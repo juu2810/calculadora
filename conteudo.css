@@ -1,0 +1,102 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;  
+}
+
+body{
+     background: linear-gradient(#A8BED8 20%, #4F7DBA);
+    height: 100vh;
+    
+}
+
+header{
+    background-color:#4F7DBA;
+    box-shadow: 0 6px 6px;
+    padding: 30px;
+    color: aliceblue;
+    font-size: 20px;
+}
+
+h1{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 30px;
+    color: rgb(15, 15, 95);
+    display: flex;
+    top: -200x
+}
+
+p{
+    font-family: 'Times New Roman', Times, serif;
+    padding: 10px;
+}
+
+.simples{
+    background-color: #4F7DBA;
+    justify-content: center;
+    align-items: center;;
+    height: 380px;
+    width: 380px;
+    box-shadow: 0 5px 5px;
+    color: aliceblue;
+    border-radius: 10px;
+}
+
+.compostos{
+    background-color: #4F7DBA;
+    justify-content: center;
+    align-items: center;;
+    height: 380px;
+    width: 380px;
+    box-shadow: 0 5px 5px;
+    color: aliceblue;
+    border-radius: 10px;
+    
+}
+
+.exemplo{
+    background-color: #4F7DBA;
+    justify-content: center;
+    align-items: center;;
+    height: 380px;
+    width: 380px;
+    box-shadow: 0 5px 5px;
+    color: aliceblue;
+    border-radius: 10px;
+    
+}
+
+.pai{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    margin-top: 200px;
+}
+.compostos h1{
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.simples h1{
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.exemplo h1{
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+img{
+    width: 370px;
+    height: 150px;
+    padding-left: 10px;
+    padding-top: 10px;
+}
+.exemplo p{
+    padding-top: 15px;
+}

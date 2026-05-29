@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="calculadora.css">
+    <title>Document</title>
+</head>
+
+<body>
+    
+
+    <header><h2>Calculadora de Juros</h2>
+    <p> Simule seus investimentos ou empréstimos <br> de forma rápida e fácil com nossa  <br>calculadora de juros</p>
+    </header>
+
+    <main>
+
+
+        <div class="pai">
+            <div class="card">
+                <center>
+                    <h1>Calculadora de juros</h1>
+        
+                </center>
+
+                <form action="">
+                    <label for="">Capital:</label>
+                    <input type="number" id="capital"><br> <br>
+
+                    <label for="">% Taxa:</label>
+                    <input type="number" id="taxa"><br> <br>
+
+                    <label for="">Tempo:</label>
+                    <input type="number" id="tempo"> <br> <br>
+
+                    <div class="juros"><label for="">Selecione o juros</label></div> <br>
+                    <select name="" id="tipoJuros">
+                        <option value="simples">Simples</option>
+                        <option value="composto">Composto</option>
+                    </select>
+                    <br> <br>
+
+
+                   
+                </form> <br>
+                 <button type="button" onclick="calcularJuros()">Enviar</button> <br> 
+
+                <button class="limpar" type="button" onclick="novoCalculo()">Novo Cálculo</button>
+
+
+                <p id="resultado"></p>
+                <p id="resultado2"></p>
+            </div>
+        </div>
+
+   <div class="conteudo"> 
+    <a href="conteudo.html">📚 Saiba mais sobre juros →</a>
+      </div> 
+        
+    </main>
+
+
+<script src="calculadora.js"></script>
+
+
+</body>
+
+</html>
